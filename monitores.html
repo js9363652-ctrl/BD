@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitores - TechStore</title>
+    <meta name="description" content="Monitores para gaming y oficina en TechStore">
+    <meta name="keywords" content="monitores, pantallas, gaming, oficina">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #f8fafc;
+            --accent-color: #059669;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+            --border-color: #e5e7eb;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--text-primary);
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white px-6 py-2 rounded-lg hover:opacity-90 transition-all duration-200;
+        }
+        
+        .btn-secondary {
+            @apply bg-[var(--secondary-color)] text-[var(--text-primary)] px-6 py-2 rounded-lg border border-[var(--border-color)] hover:bg-gray-50 transition-all duration-200;
+        }
+
+        .card {
+            @apply bg-white rounded-lg shadow-sm border border-[var(--border-color)] p-4;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/ProductCard.js"></script>
+    <script type="text/babel" src="components/CartSidebar.js"></script>
+    <script type="text/babel" src="components/MobileMenu.js"></script>
+    <script type="text/babel" src="components/NavigationSidebar.js"></script>
+    <script type="text/babel" src="components/UserProfile.js"></script>
+    <script type="text/babel" src="components/LoginModal.js"></script>
+    <script type="text/babel" src="components/RegisterModal.js"></script>
+    <script type="text/babel" src="components/PaymentModal.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="utils/cartStore.js"></script>
+    <script type="text/babel" src="utils/productData.js"></script>
+    <script type="text/babel" src="utils/userManager.js"></script>
+    <script type="text/babel" src="monitores-app.js"></script>
+</body>
+</html>
